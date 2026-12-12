@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar 8</title>
+        <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background-image: url(images/sawah.jpg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body>
+<h1 title="tutorial HTML untuk pemula">Belajar HTML #08: Cara Menampilkan Gambar di HTML</h1>
+
+<h1>Menampilkan Gambar di HTML</h1>
+  <p>Berikut ini adalah gambar sawah:</p>
+  <p>
+    <img src="sawah.jpg" />
+  </p>
+
+    <h1>Menampilkan Gambar di HTML</h1>
+  <p>Berikut ini adalah gambar Candi Borobudur:</p>
+  <p>
+    <img src="https://d2ile4x3f22snf.cloudfront.net/wp-content/uploads/sites/210/2017/11/05101441/entrance-candi-borobudur.jpg" />
+  </p>
+
+  <h1>Menampilkan Gambar di HTML</h1>
+  <p>Berikut ini adalah gambar Candi Borobudur:</p>
+  <p>
+    <img src="" alt="Candi Borobudur" />
+  </p>
+
+    <h1>Menampilkan Gambar di HTML</h1>
+  <p>Berikut ini adalah gambar sawah:</p>
+  <p>
+    <img src="sawah.jpg" width="200" height="150" alt="Sawah"/>
+    <img src="sawah.jpg" width="150" height="100" alt="Sawah"/>
+    <img src="sawah.jpg" width="50" height="50" alt="Sawah"/>
+  </p>
+
+    <h1>Style Gambar di HTML</h1>
+  <p>Berikut ini adalah gambar sawah:</p>
+  <p>
+    <img src="sawah.jpg" style="width: 160px;border: 3px solid red;" />
+    <img src="sawah.jpg" style="width: 160px;border-radius: 10px;" />
+    <img src="sawah.jpg" style="width: 100px;height: 100px;border-radius: 100%;" />
+  </p>
+
+<body style="background-image: url(sawah.jpg);">
+    <h1>Background dengan Gambar</h1>
+    <p>Halaman ini menggunakan gambar sebagai background</p>
+
+      <h1>Gambar Sebagai Link</h1>
+  <p>Coba klik gambar ini:</p>
+  <p>
+    <a href="https://www.petanikode.com">
+      <img src="sawah.jpg" width="160"/>
+    </a>
+  </p>
+
+
+    <h1>Gambar Sebagai Link</h1>
+  <p>Coba sentuh dan klik gambar ini:</p>
+  <p>
+    <img src="https://www.w3schools.com/html/workplace.jpg" usemap="#workmap"/>
+    <map name="workmap">
+      <area shape="rect" coords="34,44,270,350" title="Computer" href="#!">
+      <area shape="rect" coords="290,172,333,250" title="Phone" href="#!">
+      <area shape="circle" coords="337,300,44" title="Coffee" href="#!">
+    </map>
+  </p>
+
+    <h1>Menampilkan Gambar di HTML</h1>
+  <p>Berikut ini adalah gambar sawah:</p>
+  <p>
+    <figure>
+      <img src="sawah.jpg" width="300" alt="Sawah"/>
+      <figcaption>Landscape sawah dan langit</figcaption>
+    </figure>
+  </p>
+
+    <h1>Menampilkan Gambar di HTML</h1>
+  <p>Berikut ini adalah gambar sawah:</p>
+  <p>
+
+    <picture>
+      <source media="(min-width: 650px)" srcset="sawah.jpg">
+      <source media="(min-width: 450px)" srcset="sawah-sm.jpg">
+      <img src="sawah.jpg">
+    </picture>
+
+  </p>
+   
+
+</body>
+
+</body>
+</html>

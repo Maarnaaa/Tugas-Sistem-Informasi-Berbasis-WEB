@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar 13</title>
+</head>
+<body>
+    <h1 title="tutorial HTML untuk pemula">Belajar HTML #13: Cara Menambahkan Video pada Web?</h1>
+
+      <h1>Contoh Video di HTML</h1>
+  <video controls>
+    <source src="cat-herd.webm" type="video/webm" />
+    Browsermu tidak mendukung tag ini, upgrade donk!
+  </video>
+
+  <video>
+<source src="video/malino.mp4">
+</video>
+
+<video>
+<source src="https://www.petanikode.com/img/html-video/cat-herd.webm">
+</video>
+
+<video loop="true">
+<source src="malino.mp4" />
+</video>
+
+<video loop>
+<source src="malino.mp4" />
+</video>
+
+<video loop="false">
+<source src="malino.mp4" />
+</video>
+
+<!-- boleh juga seperti ini: -->
+<video>
+<source src="malinomp4" />
+</video>
+
+  <h1>Contoh Video sebagai gif</h1>
+  <video autoplay loop muted playsinline>
+    <source src="cat-herd.webm" type="video/webm" />
+    <source src="cat-herd.mp4" type="video/mp4" />
+  </video>  
+
+  <h1>Video Subtitle</h1>
+  <video controls>
+    <source src="cat-herd.webm" type="video/webm"/>
+    <source src="cat-herd.mp4" type="video/mp4"/>
+    <track src="cat-herd-id.vtt" kind="subtitles" srclang="id" label="Indonesia"/>
+  </video>
+
+   <h1>Video dari Youtube</h1>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/N7iY-jNWeFc"></iframe>
+
+  
+</body>
+</html>
